@@ -104,11 +104,11 @@ and the app falls back to the system font when offline.
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/ecovia-ai.git
+git clone https://github.com/pkmohamedziyadh/ecovia-ai.git
 cd ecovia-ai
 python -m venv .venv
 source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
+pip install -r requirements-dev.txt   # app + pytest (use requirements.txt for the app only)
 ```
 
 ## Running the application
@@ -127,6 +127,17 @@ Other commands:
 python -m ml.evaluate_model                 # baseline comparison + scenario table -> docs/evaluation_report.md
 python -m ml.train_model --include-feedback # retrain including user corrections from the database
 ```
+
+## Deploying on Streamlit Community Cloud
+
+1. Sign in at https://share.streamlit.io with GitHub and click **Create app → Deploy a public app from GitHub**.
+2. Repository `pkmohamedziyadh/ecovia-ai`, branch `main`, main file `app.py`.
+3. Under **Advanced settings**, choose Python 3.12 or 3.13. No secrets are needed.
+4. Click **Deploy**. On first launch the app fits the model from the dataset (a few seconds) using the
+   evaluated settings in `ml/model/metrics.json`.
+
+Note: Streamlit Cloud storage is temporary, so the SQLite history resets whenever the app restarts or goes to
+sleep. Run the app locally if you need history to persist.
 
 ## Dataset
 

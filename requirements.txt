@@ -1,8 +1,8 @@
-# Tested with Python 3.13 and the versions below (minimums are what the code needs).
-streamlit>=1.50
-scikit-learn>=1.5
-pandas>=2.2
-numpy>=1.26
-plotly>=5.24
-joblib>=1.4
-pytest>=8.0
+# Runtime dependencies, pinned to the versions the project was tested with
+# (Python 3.13; also works on 3.11 / 3.12).
+streamlit==1.68.0
+scikit-learn==1.9.1
+pandas==3.0.5
+numpy==2.5.3
+plotly==7.2.0
+joblib==1.6.0

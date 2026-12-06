@@ -23,7 +23,21 @@ LOGO_PATH = BASE_DIR / "assets" / "logo" / "ecovia_logo.svg"
 LOGO_MARK_PATH = BASE_DIR / "assets" / "logo" / "ecovia_mark.svg"
 
 # The database location can be overridden (used by the test-suite).
-DB_PATH = Path(os.environ.get("ECOVIA_DB_PATH", BASE_DIR / "data" / "ecovia.db"))
+def _default_db_path() -> Path:
+    """data/ecovia.db, or a temp-dir fallback if the app folder is read-only."""
+    preferred = BASE_DIR / "data"
+    try:
+        preferred.mkdir(parents=True, exist_ok=True)
+        probe = preferred / ".write_test"
+        probe.touch()
+        probe.unlink()
+        return preferred / "ecovia.db"
+    except OSError:
+        import tempfile
+        return Path(tempfile.gettempdir()) / "ecovia_ai" / "ecovia.db"
+
+
+DB_PATH = Path(os.environ.get("ECOVIA_DB_PATH") or _default_db_path())
 
 # --------------------------------------------------------------------------
 # Categories

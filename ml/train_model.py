@@ -206,6 +206,23 @@ def train(include_feedback: bool = False, save: bool = True, verbose: bool = Tru
     return metrics
 
 
+def train_final_model(model_path: Path = config.MODEL_PATH) -> Path:
+    """Fast path used on first app launch (e.g. on Streamlit Community Cloud).
+
+    Fits the final pipeline once with the C recorded in metrics.json, skipping the
+    grid search and cross-validation. Takes about a second. The committed
+    metrics.json is left untouched.
+    """
+    best_C = 10.0
+    if config.METRICS_PATH.exists():
+        best_C = float(json.loads(config.METRICS_PATH.read_text()).get("best_C", best_C))
+    df = load_dataset()
+    model = build_pipeline(C=best_C).fit(df["clean"], df["category"])
+    Path(model_path).parent.mkdir(parents=True, exist_ok=True)
+    joblib.dump(model, model_path)
+    return Path(model_path)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Train the ECOVIA AI waste classifier")
     parser.add_argument("--include-feedback", action="store_true",

@@ -53,10 +53,13 @@ class WasteClassifier:
             if not self.model_path.exists():
                 if not auto_train:
                     raise FileNotFoundError(f"No trained model at {self.model_path}")
-                from ml.train_model import train
+                from ml.train_model import train, train_final_model
 
-                train(save=True, verbose=False, model_path=self.model_path,
-                      metrics_path=self.model_path.parent / "metrics.json")
+                if config.METRICS_PATH.exists():
+                    train_final_model(self.model_path)  # fast: reuse the evaluated C
+                else:
+                    train(save=True, verbose=False, model_path=self.model_path,
+                          metrics_path=self.model_path.parent / "metrics.json")
             self.pipeline = joblib.load(self.model_path)
 
         union = self.pipeline.named_steps["features"]
