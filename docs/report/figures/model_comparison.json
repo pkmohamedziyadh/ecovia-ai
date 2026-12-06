@@ -1,0 +1,30 @@
+[
+ {
+  "model": "Majority-class baseline",
+  "accuracy": 0.1978126585300349,
+  "accuracy_std": 0.007520915833117793,
+  "f1": 0.06604491572912626,
+  "f1_std": 0.0020778506368680913
+ },
+ {
+  "model": "TF-IDF (words) + Multinomial Naive Bayes",
+  "accuracy": 0.7354480618304438,
+  "accuracy_std": 0.009531861093363408,
+  "f1": 0.7432873415322969,
+  "f1_std": 0.013295921806714066
+ },
+ {
+  "model": "TF-IDF (words) + Logistic Regression",
+  "accuracy": 0.8257532352560851,
+  "accuracy_std": 0.023231475335382144,
+  "f1": 0.829167981387625,
+  "f1_std": 0.019157136043692635
+ },
+ {
+  "model": "TF-IDF (words + char n-grams) + Logistic Regression [selected]",
+  "accuracy": 0.8516979499268897,
+  "accuracy_std": 0.035162713289552214,
+  "f1": 0.8540112328976702,
+  "f1_std": 0.03672490774352032
+ }
+]

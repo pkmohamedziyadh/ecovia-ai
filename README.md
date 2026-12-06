@@ -206,6 +206,7 @@ selected by postcode, a larger crowd-sourced dataset with active learning from f
 
 ## Documentation
 
-- [`docs/ACADEMIC_REPORT.md`](docs/ACADEMIC_REPORT.md): full academic report (abstract to references)
+- [`docs/report/ECOVIA_AI_Project_Report.pdf`](docs/report/ECOVIA_AI_Project_Report.pdf): project report (also as .docx)
+- [`docs/ACADEMIC_REPORT.md`](docs/ACADEMIC_REPORT.md): academic report in Markdown
 - [`docs/DEMO_SCRIPT.md`](docs/DEMO_SCRIPT.md): presentation walkthrough and viva preparation
 - [`docs/evaluation_report.md`](docs/evaluation_report.md): generated evaluation results
