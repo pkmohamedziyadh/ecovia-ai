@@ -1,0 +1,146 @@
+{
+  "_meta": {
+    "description": "Rule-based safety layer. Rules are matched on the cleaned user text, independent of the ML prediction, so hazards are never left to a statistical guess. 'keywords' are whole-word phrases (simple plurals are matched automatically). 'requires_any', when present, means at least one of those words must also appear.",
+    "severity_levels": ["critical", "warning", "info"]
+  },
+  "rules": [
+    {
+      "id": "battery",
+      "label": "Battery / stored energy",
+      "severity": "critical",
+      "keywords": ["battery", "batteries", "lithium", "li-ion", "li ion", "power bank", "button cell", "swollen", "lipo", "accumulator"],
+      "recyclable": false,
+      "override_disposal": "Take to a dedicated battery collection point (many supermarkets and electronics shops have one) or a household hazardous-waste site.",
+      "precautions": [
+        "Do NOT put batteries in household bins or recycling: damaged lithium batteries cause fires in bin lorries and sorting plants.",
+        "Tape over the terminals of lithium and 9V batteries before storage or drop-off.",
+        "A swollen or hot battery should be kept away from flammable materials and taken for disposal promptly."
+      ]
+    },
+    {
+      "id": "chemical",
+      "label": "Household chemicals",
+      "severity": "critical",
+      "keywords": ["paint", "solvent", "thinner", "pesticide", "insecticide", "herbicide", "weedkiller", "bleach", "chemical", "chemicals", "motor oil", "engine oil", "antifreeze", "acid", "drain cleaner", "nail polish remover", "acetone", "kerosene", "petrol", "gasoline", "turpentine", "poison"],
+      "recyclable": false,
+      "override_disposal": "Take to a household hazardous-waste collection or recycling centre. Never pour down drains or into the ground.",
+      "precautions": [
+        "Keep chemicals in their original labelled containers with lids tightly closed.",
+        "Never mix different chemicals.",
+        "Containers that still hold residue must not go in normal recycling."
+      ]
+    },
+    {
+      "id": "medical",
+      "label": "Medical / clinical waste",
+      "severity": "critical",
+      "keywords": ["syringe", "needle", "sharps", "lancet", "insulin pen", "medicine", "medicines", "medication", "pill", "pills", "tablets", "capsule", "antibiotic", "blood", "bandage", "dressing", "catheter", "inhaler", "expired drugs"],
+      "recyclable": false,
+      "override_disposal": "Return unused medicines to a pharmacy. Put needles and lancets in an approved sharps container and return it through your pharmacy or health provider.",
+      "precautions": [
+        "Never put loose needles or sharps in household bins: they injure waste workers.",
+        "Do not flush medicines down the toilet or sink.",
+        "Items soiled with blood or bodily fluids are clinical waste: follow local health-authority guidance."
+      ]
+    },
+    {
+      "id": "mercury",
+      "label": "Contains mercury",
+      "severity": "critical",
+      "keywords": ["fluorescent", "cfl", "tube light", "tubelight", "energy saving bulb", "mercury", "thermometer"],
+      "recyclable": false,
+      "override_disposal": "Take to a lamp or hazardous-waste collection point (often at household recycling centres or lighting retailers).",
+      "precautions": [
+        "If a fluorescent lamp breaks, ventilate the room and avoid vacuuming the fragments.",
+        "Do not put these lamps in the glass bottle bank."
+      ]
+    },
+    {
+      "id": "sharp_glass",
+      "label": "Broken / sharp glass",
+      "severity": "warning",
+      "keywords": ["broken", "shattered", "shards", "shard", "cracked", "fragments", "smashed", "chipped"],
+      "requires_any": ["glass", "mirror", "window", "bulb", "vase", "jar", "bottle", "tumbler", "pane"],
+      "applies_to": ["glass"],
+      "recyclable": null,
+      "override_disposal": null,
+      "precautions": [
+        "Wear gloves and wrap broken glass in thick paper or cardboard, then label it 'BROKEN GLASS' to protect waste workers.",
+        "Do not put loose broken glass in paper or plastic recycling."
+      ]
+    },
+    {
+      "id": "non_container_glass",
+      "label": "Non-container glass",
+      "severity": "warning",
+      "keywords": ["window", "mirror", "pyrex", "drinking glass", "wine glass", "tumbler", "light bulb", "bulb", "incandescent", "tempered", "ovenware", "glass plate", "glass bowl", "vase", "pane"],
+      "applies_to": ["glass"],
+      "recyclable": false,
+      "override_disposal": "Not accepted in bottle banks. Take to a household recycling centre (flat glass/rubble) or wrap safely and place in general waste.",
+      "precautions": [
+        "This glass has a different melting point from bottles and jars and would contaminate container-glass recycling."
+      ]
+    },
+    {
+      "id": "contaminated",
+      "label": "Food or grease contamination",
+      "severity": "warning",
+      "keywords": ["greasy", "grease", "oily", "food-soiled", "food soiled", "soiled", "dirty", "stained", "contaminated", "food stains", "leftover food", "mouldy", "moldy", "soggy", "wet", "used napkin", "used tissue"],
+      "applies_to": ["paper", "plastic"],
+      "recyclable": false,
+      "override_disposal": "If it can be cleaned, clean it and recycle. If not, plain uncoated paper can go in compost or food waste; heavily soiled plastic goes in general waste.",
+      "precautions": [
+        "Food and grease contaminate whole batches of recycling.",
+        "For pizza boxes, tear off and recycle the clean parts; compost or bin the greasy parts."
+      ]
+    },
+    {
+      "id": "lined_paper",
+      "label": "Plastic-lined or coated paper",
+      "severity": "info",
+      "keywords": ["paper cup", "coffee cup", "tetra pak", "tetrapak", "juice carton", "milk carton", "laminated", "waxed", "receipt", "receipts", "glitter", "foil"],
+      "applies_to": ["paper"],
+      "recyclable": false,
+      "override_disposal": "Usually not accepted with normal paper. Use a dedicated carton/cup collection point if available, otherwise general waste.",
+      "precautions": [
+        "Coated, laminated, foil or thermal paper cannot be pulped with normal paper."
+      ]
+    },
+    {
+      "id": "soft_plastic",
+      "label": "Soft plastic film",
+      "severity": "info",
+      "keywords": ["bag", "bags", "film", "wrapper", "wrap", "cling", "polythene", "bubble wrap", "packet", "crisp", "chips packet"],
+      "applies_to": ["plastic"],
+      "recyclable": null,
+      "override_disposal": "Soft plastics are often rejected in kerbside bins. Use a supermarket soft-plastics drop-off point where available, otherwise general waste.",
+      "precautions": [
+        "Film tangles in sorting machinery; only put it in kerbside recycling if your local scheme explicitly accepts it."
+      ]
+    },
+    {
+      "id": "polystyrene",
+      "label": "Polystyrene foam",
+      "severity": "info",
+      "keywords": ["polystyrene", "styrofoam", "foam", "eps", "thermocol"],
+      "applies_to": ["plastic"],
+      "recyclable": false,
+      "override_disposal": "Rarely accepted in kerbside recycling. Check for a local polystyrene drop-off; otherwise general waste.",
+      "precautions": [
+        "Break it up as little as possible: foam beads scatter easily and pollute waterways."
+      ]
+    },
+    {
+      "id": "animal_products",
+      "label": "Meat, fish or dairy",
+      "severity": "info",
+      "keywords": ["meat", "fish", "bone", "bones", "chicken", "dairy", "cheese"],
+      "applies_to": ["organic"],
+      "recyclable": null,
+      "override_disposal": "Use a council food-waste collection if available; do not add to an open home compost heap.",
+      "precautions": [
+        "Meat, fish and dairy attract pests and smell in home compost."
+      ]
+    }
+  ]
+}

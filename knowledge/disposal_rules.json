@@ -1,0 +1,97 @@
+{
+  "_meta": {
+    "description": "Generic disposal guidance used by the ECOVIA AI recommendation engine. It is not tied to any specific municipality. Users must follow their local waste collection rules where they differ.",
+    "version": "1.0",
+    "local_rules_notice": "Recycling rules vary between councils and countries. Check your local waste collection guidelines before disposing of this item."
+  },
+  "categories": {
+    "plastic": {
+      "display_name": "Plastic Waste",
+      "material_info": "Synthetic polymers such as PET (1), HDPE (2), PP (5), LDPE film (4) and polystyrene (6). The resin code is usually stamped inside a triangle on the item.",
+      "default_recyclable": true,
+      "disposal_method": "Dry recycling bin, if your local scheme accepts this type of plastic.",
+      "preparation": [
+        "Empty the item completely and rinse off food or liquid residue.",
+        "Check the resin code: PET (1) and HDPE (2) are the most widely accepted.",
+        "Replace caps if your local scheme asks for it, otherwise recycle them separately.",
+        "Do not bag recyclables unless your collector asks you to."
+      ],
+      "precautions": [
+        "Soft plastic film (bags, wrappers, cling film) is often NOT accepted in kerbside bins. Many supermarkets run separate drop-off points.",
+        "Polystyrene foam and black plastic trays are rejected by many sorting facilities.",
+        "Never burn plastic: it releases toxic fumes."
+      ],
+      "environmental_benefit": "Recycling keeps plastic out of landfill and waterways and reduces demand for new fossil-based plastic.",
+      "non_recyclable_disposal": "General waste (residual) bin."
+    },
+    "paper": {
+      "display_name": "Paper & Cardboard",
+      "material_info": "Cellulose fibre products including newspaper, office paper, cardboard and paperboard cartons.",
+      "default_recyclable": true,
+      "disposal_method": "Paper and cardboard recycling bin.",
+      "preparation": [
+        "Keep it clean and dry: wet or food-soiled paper lowers the quality of the recycled pulp.",
+        "Flatten cardboard boxes to save space.",
+        "Remove plastic tape, plastic windows and other non-paper parts where practical."
+      ],
+      "precautions": [
+        "Paper with a plastic lining (coffee cups, some food cartons) usually needs a specialist stream.",
+        "Thermal till receipts often contain BPA/BPS and are generally not recyclable: put them in general waste.",
+        "Glitter or foil wrapping paper cannot be recycled as paper."
+      ],
+      "environmental_benefit": "Paper fibres can be recycled several times, which reduces tree harvesting, water use and energy compared with virgin paper.",
+      "non_recyclable_disposal": "Compost (if plain and uncoated) or general waste."
+    },
+    "organic": {
+      "display_name": "Organic Waste",
+      "material_info": "Biodegradable food and garden material such as fruit and vegetable scraps, leftovers, leaves and grass.",
+      "default_recyclable": true,
+      "disposal_method": "Food/garden waste bin or home compost.",
+      "preparation": [
+        "Remove stickers, rubber bands and any packaging.",
+        "Drain excess liquid before putting food in the caddy.",
+        "Use compostable liners only if your collector accepts them."
+      ],
+      "precautions": [
+        "Meat, fish, bones and dairy should not go in most home compost heaps (they attract pests). Use a council food-waste collection instead if one exists.",
+        "Diseased plants and invasive weeds should not be home-composted."
+      ],
+      "environmental_benefit": "Composting or anaerobic digestion turns food waste into soil improver or biogas and avoids methane emissions from landfill.",
+      "non_recyclable_disposal": "General waste bin if no food or garden waste collection is available."
+    },
+    "glass": {
+      "display_name": "Glass Waste",
+      "material_info": "Soda-lime container glass (bottles and jars). Window glass, mirrors, ovenware and drinking glasses have a different composition.",
+      "default_recyclable": true,
+      "disposal_method": "Glass recycling bin or bottle bank (bottles and jars only).",
+      "preparation": [
+        "Empty and rinse bottles and jars.",
+        "Remove metal or plastic lids and recycle them separately.",
+        "Sort by colour if your bottle bank has separate sections."
+      ],
+      "precautions": [
+        "Only bottles and jars belong in the bottle bank. Window glass, mirrors, Pyrex, drinking glasses and light bulbs melt at different temperatures and contaminate the batch.",
+        "Handle broken glass with gloves."
+      ],
+      "environmental_benefit": "Container glass can be recycled indefinitely without loss of quality, and using cullet lowers furnace energy.",
+      "non_recyclable_disposal": "Wrap safely and place in general waste, or take to a household recycling centre."
+    },
+    "electronic": {
+      "display_name": "Electronic Waste (E-waste)",
+      "material_info": "Electrical and electronic equipment containing circuit boards, metals, plastics and sometimes batteries or hazardous substances.",
+      "default_recyclable": true,
+      "disposal_method": "Authorised e-waste collection point, retailer take-back scheme or household recycling centre. Never the general bin.",
+      "preparation": [
+        "Back up and securely wipe personal data from phones, computers and storage devices.",
+        "Remove batteries if they come out easily and dispose of them separately.",
+        "Keep cables and chargers together with the device if dropping off."
+      ],
+      "precautions": [
+        "E-waste can contain lead, mercury, cadmium and brominated flame retardants. Do not dismantle or burn it.",
+        "Devices that still work may be donated or resold."
+      ],
+      "environmental_benefit": "Recovering copper, gold, rare earths and other metals reduces mining, and correct handling keeps toxic substances out of soil and water.",
+      "non_recyclable_disposal": "E-waste collection point (e-waste should never go to general waste)."
+    }
+  }
+}

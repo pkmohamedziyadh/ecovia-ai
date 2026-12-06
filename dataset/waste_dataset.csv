@@ -1,0 +1,468 @@
+text,category,item_group
+empty plastic water bottle,plastic,water_bottle
+a used PET drinking water bottle with the cap,plastic,water_bottle
+clear plastic mineral water bottle crushed flat,plastic,water_bottle
+soda bottle made of plastic,plastic,soft_drink_bottle
+2 litre cola bottle plastic,plastic,soft_drink_bottle
+empty fizzy drink PET bottle,plastic,soft_drink_bottle
+plastic shopping bag from the supermarket,plastic,carrier_bag
+thin polythene carry bag,plastic,carrier_bag
+old grocery bag made of plastic film,plastic,carrier_bag
+plastic yogurt cup,plastic,yogurt_pot
+empty yoghurt pot with foil lid removed,plastic,yogurt_pot
+small plastic dessert tub,plastic,yogurt_pot
+shampoo bottle plastic,plastic,shampoo_bottle
+empty conditioner bottle squeezed out,plastic,shampoo_bottle
+plastic body wash container,plastic,shampoo_bottle
+plastic takeaway food container with lid,plastic,takeaway_box
+clear plastic clamshell box from salad,plastic,takeaway_box
+black plastic food tray from ready meal,plastic,takeaway_box
+plastic straw,plastic,straw
+used drinking straws made of plastic,plastic,straw
+single use plastic stirrer and straw,plastic,straw
+bubble wrap packaging,plastic,bubble_wrap
+air pillow packing material plastic,plastic,bubble_wrap
+plastic packing film from a parcel,plastic,bubble_wrap
+milk jug made of HDPE plastic,plastic,milk_jug
+empty plastic milk carton jug,plastic,milk_jug
+white plastic milk bottle,plastic,milk_jug
+plastic bottle cap,plastic,bottle_cap
+loose screw caps from bottles,plastic,bottle_cap
+plastic lids from jars and bottles,plastic,bottle_cap
+chips packet crinkly plastic wrapper,plastic,snack_wrapper
+crisp bag wrapper,plastic,snack_wrapper
+chocolate bar plastic wrapper,plastic,snack_wrapper
+plastic cling film wrap,plastic,cling_film
+used food wrap plastic sheet,plastic,cling_film
+stretch wrap from pallets,plastic,cling_film
+detergent bottle plastic,plastic,detergent_bottle
+empty laundry liquid jug,plastic,detergent_bottle
+dish soap squeeze bottle,plastic,detergent_bottle
+broken plastic toy,plastic,plastic_toy
+old plastic action figure,plastic,plastic_toy
+kids toy blocks made of plastic,plastic,plastic_toy
+disposable plastic cutlery fork and spoon,plastic,cutlery
+plastic spoons from takeaway,plastic,cutlery
+single use plastic knife,plastic,cutlery
+plastic cup from a party,plastic,plastic_cup
+disposable clear plastic tumbler,plastic,plastic_cup
+iced coffee plastic cup with dome lid,plastic,plastic_cup
+polystyrene foam cup,plastic,styrofoam
+styrofoam takeaway box,plastic,styrofoam
+expanded polystyrene packaging foam blocks,plastic,styrofoam
+plastic flower pot,plastic,plant_pot
+black plastic plant pot from garden centre,plastic,plant_pot
+plastic seedling tray,plastic,plant_pot
+plastic coat hanger,plastic,hanger
+broken clothes hanger made of plastic,plastic,hanger
+cracked plastic hangers,plastic,hanger
+plastic bucket with a crack,plastic,bucket
+old plastic washing basin,plastic,bucket
+plastic storage box lid,plastic,bucket
+toothpaste tube plastic,plastic,toothpaste_tube
+squeezed out tube of toothpaste,plastic,toothpaste_tube
+plastic toothbrush,plastic,toothbrush
+old worn toothbrush,plastic,toothbrush
+used plastic toothbrush head,plastic,toothbrush
+plastic blister packaging from a toy,plastic,blister_pack
+clear plastic clamshell packaging,plastic,blister_pack
+hard plastic packaging around headphones,plastic,blister_pack
+plastic bread bag,plastic,bread_bag
+bread loaf plastic bag with tie,plastic,bread_bag
+plastic sandwich bag zip lock,plastic,bread_bag
+plastic ketchup squeeze bottle,plastic,sauce_bottle
+empty mayonnaise plastic bottle,plastic,sauce_bottle
+plastic sauce bottle,plastic,sauce_bottle
+old newspaper,paper,newspaper
+stack of yesterday's newspapers,paper,newspaper
+newsprint pages from the daily paper,paper,newspaper
+cardboard box,paper,cardboard_box
+flattened corrugated cardboard shipping box,paper,cardboard_box
+brown carton from an online delivery,paper,cardboard_box
+used notebook with handwritten pages,paper,notebook
+old school exercise book,paper,notebook
+spiral notebook paper sheets,paper,notebook
+magazine,paper,magazine
+glossy magazine pages,paper,magazine
+old fashion magazines,paper,magazine
+office printer paper,paper,office_paper
+A4 printed sheets from the office,paper,office_paper
+shredded office documents,paper,office_paper
+paper bag from a shop,paper,paper_bag
+brown kraft paper bag,paper,paper_bag
+paper shopping bag with handles,paper,paper_bag
+cereal box,paper,cereal_box
+empty breakfast cereal carton,paper,cereal_box
+thin cardboard food packaging box,paper,cereal_box
+paper envelope,paper,envelope
+old letters and envelopes,paper,envelope
+junk mail envelopes,paper,envelope
+egg carton made of cardboard,paper,egg_carton
+moulded pulp egg box,paper,egg_carton
+paper egg tray,paper,egg_carton
+toilet paper roll tube,paper,toilet_roll
+empty cardboard tube from kitchen roll,paper,toilet_roll
+cardboard core of a paper towel roll,paper,toilet_roll
+old book with torn cover,paper,book
+paperback novel falling apart,paper,book
+used textbook pages,paper,book
+wrapping paper,paper,wrapping_paper
+gift wrap paper sheets,paper,wrapping_paper
+used birthday wrapping paper,paper,wrapping_paper
+paper receipt,paper,receipt
+shop till receipts,paper,receipt
+printed bill and receipts,paper,receipt
+greeting card,paper,greeting_card
+birthday card made of card stock,paper,greeting_card
+old christmas cards,paper,greeting_card
+pizza box with grease stains,paper,pizza_box
+greasy cardboard pizza box,paper,pizza_box
+pizza delivery box,paper,pizza_box
+paper cup from coffee shop,paper,paper_cup
+disposable paper coffee cup,paper,paper_cup
+takeaway hot drink paper cup,paper,paper_cup
+used paper napkin,paper,napkin
+paper napkins and tissues,paper,napkin
+dirty paper serviette,paper,napkin
+paper plate,paper,paper_plate
+disposable paper plates from a party,paper,paper_plate
+used cardboard plate,paper,paper_plate
+sticky notes,paper,sticky_note
+post it notes,paper,sticky_note
+paper memo pads,paper,sticky_note
+brochure and leaflet,paper,leaflet
+advertising flyers,paper,leaflet
+printed pamphlets,paper,leaflet
+telephone directory,paper,phone_book
+old phone book,paper,phone_book
+thick yellow pages catalogue,paper,phone_book
+shoe box made of cardboard,paper,shoe_box
+empty shoebox,paper,shoe_box
+cardboard gift box,paper,shoe_box
+paper straw,paper,paper_straw
+used paper drinking straws,paper,paper_straw
+soggy paper straw,paper,paper_straw
+calendar pages,paper,calendar
+old wall calendar,paper,calendar
+desk calendar paper,paper,calendar
+banana peel,organic,banana_peel
+rotten banana skin,organic,banana_peel
+peels of bananas,organic,banana_peel
+apple core,organic,apple_core
+half eaten apple,organic,apple_core
+leftover apple pieces,organic,apple_core
+vegetable scraps,organic,vegetable_scraps
+carrot and potato peelings,organic,vegetable_scraps
+onion skins and cabbage leaves,organic,vegetable_scraps
+leftover cooked rice,organic,food_leftovers
+food leftovers from dinner,organic,food_leftovers
+plate scrapings and leftover curry,organic,food_leftovers
+used coffee grounds,organic,coffee_grounds
+spent espresso coffee grounds,organic,coffee_grounds
+coffee filter with grounds,organic,coffee_grounds
+used tea bag,organic,tea_bag
+loose tea leaves,organic,tea_bag
+old tea leaves from the pot,organic,tea_bag
+eggshells,organic,eggshells
+crushed egg shells,organic,eggshells
+broken shells from boiled eggs,organic,eggshells
+grass clippings,organic,grass
+lawn cuttings from mowing,organic,grass
+freshly cut grass,organic,grass
+dry fallen leaves,organic,leaves
+autumn leaves raked from the garden,organic,leaves
+pile of dead leaves,organic,leaves
+orange peel,organic,citrus_peel
+lemon and lime peels,organic,citrus_peel
+mandarin skins,organic,citrus_peel
+stale bread,organic,bread
+mouldy bread slices,organic,bread
+old bread crusts,organic,bread
+small branches and twigs,organic,twigs
+hedge trimmings,organic,twigs
+pruned tree branches,organic,twigs
+wilted flowers,organic,flowers
+dead bouquet of flowers,organic,flowers
+old cut flowers and stems,organic,flowers
+spoiled fruit,organic,spoiled_fruit
+rotten tomatoes,organic,spoiled_fruit
+overripe mango gone bad,organic,spoiled_fruit
+fish bones,organic,fish_bones
+leftover fish skin and bones,organic,fish_bones
+fish scraps after cleaning,organic,fish_bones
+chicken bones,organic,meat_scraps
+leftover meat scraps,organic,meat_scraps
+cooked bones from dinner,organic,meat_scraps
+watermelon rind,organic,melon_rind
+melon skin,organic,melon_rind
+pumpkin skin and seeds,organic,melon_rind
+corn cob,organic,corn_cob
+corn husks,organic,corn_cob
+eaten maize cob,organic,corn_cob
+nut shells,organic,nut_shells
+peanut shells,organic,nut_shells
+walnut and pistachio shells,organic,nut_shells
+coconut husk,organic,coconut
+coconut shell halves,organic,coconut
+dry coconut fibre,organic,coconut
+weeds pulled from the garden,organic,weeds
+uprooted garden weeds,organic,weeds
+garden waste and plant cuttings,organic,weeds
+potato peel,organic,potato_peel
+peeled potato skins,organic,potato_peel
+sweet potato peelings,organic,potato_peel
+sawdust from untreated wood,organic,sawdust
+wood shavings,organic,sawdust
+untreated wood chips,organic,sawdust
+cooked pasta leftovers,organic,pasta
+old noodles,organic,pasta
+spoiled spaghetti,organic,pasta
+glass bottle,glass,glass_bottle
+empty wine bottle,glass,glass_bottle
+green glass beer bottle,glass,glass_bottle
+glass jar,glass,glass_jar
+empty jam jar made of glass,glass,glass_jar
+pickle jar,glass,glass_jar
+broken window glass,glass,window_glass
+cracked pane of window glass,glass,window_glass
+old glass window panel,glass,window_glass
+drinking glass,glass,drinking_glass
+chipped water tumbler made of glass,glass,drinking_glass
+broken wine glass,glass,drinking_glass
+glass perfume bottle,glass,perfume_bottle
+empty cologne glass bottle,glass,perfume_bottle
+small glass fragrance flask,glass,perfume_bottle
+baby food jar,glass,baby_food_jar
+small glass jar of baby food,glass,baby_food_jar
+glass puree jar,glass,baby_food_jar
+mirror,glass,mirror
+broken bathroom mirror,glass,mirror
+cracked mirror glass,glass,mirror
+glass sauce bottle,glass,sauce_bottle_glass
+empty soy sauce bottle made of glass,glass,sauce_bottle_glass
+glass vinegar bottle,glass,sauce_bottle_glass
+light bulb,glass,light_bulb
+old incandescent bulb,glass,light_bulb
+burnt out glass bulb,glass,light_bulb
+glass vase,glass,vase
+broken flower vase,glass,vase
+decorative glass vase,glass,vase
+glass food container,glass,glass_container
+pyrex glass dish,glass,glass_container
+glass storage jar with lid,glass,glass_container
+glass olive oil bottle,glass,oil_bottle
+empty cooking oil glass bottle,glass,oil_bottle
+dark glass oil bottle,glass,oil_bottle
+glass medicine bottle,glass,medicine_bottle_glass
+small brown glass vial,glass,medicine_bottle_glass
+empty glass syrup bottle,glass,medicine_bottle_glass
+glass coffee jar,glass,coffee_jar
+instant coffee glass jar,glass,coffee_jar
+empty glass jar from coffee,glass,coffee_jar
+glass milk bottle,glass,milk_bottle_glass
+returnable glass milk bottle,glass,milk_bottle_glass
+old fashioned glass milk bottle,glass,milk_bottle_glass
+glass juice bottle,glass,juice_bottle
+empty juice bottle made of glass,glass,juice_bottle
+glass smoothie bottle,glass,juice_bottle
+candle jar,glass,candle_jar
+empty glass candle holder,glass,candle_jar
+glass votive candle cup,glass,candle_jar
+broken glass shards,glass,glass_shards
+shattered glass pieces,glass,glass_shards
+sharp glass fragments,glass,glass_shards
+glass spirits bottle,glass,spirits_bottle
+empty whisky bottle,glass,spirits_bottle
+vodka glass bottle,glass,spirits_bottle
+glass honey jar,glass,honey_jar
+empty honey pot made of glass,glass,honey_jar
+glass jar of honey finished,glass,honey_jar
+glass cosmetic jar,glass,cosmetic_jar
+face cream glass jar,glass,cosmetic_jar
+empty glass nail polish bottle,glass,cosmetic_jar
+glass tableware plate,glass,glass_plate
+tempered glass plate,glass,glass_plate
+broken glass bowl,glass,glass_plate
+old mobile phone,electronic,mobile_phone
+broken smartphone,electronic,mobile_phone
+cracked screen cell phone,electronic,mobile_phone
+phone charger,electronic,charger
+old USB charging adapter,electronic,charger
+laptop power adapter brick,electronic,charger
+circuit board,electronic,circuit_board
+old PCB from a computer,electronic,circuit_board
+printed circuit board with chips,electronic,circuit_board
+old laptop,electronic,laptop
+broken notebook computer,electronic,laptop
+dead laptop that will not turn on,electronic,laptop
+computer keyboard,electronic,keyboard
+broken keyboard,electronic,keyboard
+old wired keyboard and mouse,electronic,keyboard
+earphones,electronic,earphones
+broken headphones,electronic,earphones
+wired earbuds,electronic,earphones
+USB cable,electronic,cable
+tangled charging cables,electronic,cable
+old HDMI and power cords,electronic,cable
+television,electronic,television
+old CRT TV,electronic,television
+broken LED TV screen,electronic,television
+computer monitor,electronic,monitor
+old LCD monitor,electronic,monitor
+flat screen display,electronic,monitor
+used AA battery,electronic,battery
+dead alkaline batteries,electronic,battery
+old lithium phone battery,electronic,battery
+remote control,electronic,remote
+TV remote,electronic,remote
+broken remote controller,electronic,remote
+hair dryer,electronic,hair_dryer
+broken blow dryer,electronic,hair_dryer
+old electric hair straightener,electronic,hair_dryer
+electric kettle,electronic,kettle
+broken electric kettle,electronic,kettle
+old toaster,electronic,kettle
+microwave oven,electronic,microwave
+broken microwave,electronic,microwave
+old small kitchen appliance,electronic,microwave
+computer mouse,electronic,mouse
+wireless mouse,electronic,mouse
+broken optical mouse,electronic,mouse
+tablet,electronic,tablet
+old ipad,electronic,tablet
+broken android tablet,electronic,tablet
+printer,electronic,printer
+old inkjet printer,electronic,printer
+broken laser printer,electronic,printer
+digital camera,electronic,camera
+old compact camera,electronic,camera
+broken webcam,electronic,camera
+hard drive,electronic,hard_drive
+old external hard disk,electronic,hard_drive
+USB flash drive pen drive,electronic,hard_drive
+game console,electronic,console
+old gaming controller,electronic,console
+broken video game console,electronic,console
+smart watch,electronic,smartwatch
+old fitness tracker band,electronic,smartwatch
+broken digital wristwatch,electronic,smartwatch
+router,electronic,router
+old wifi modem,electronic,router
+broken network switch,electronic,router
+power bank,electronic,power_bank
+swollen portable charger,electronic,power_bank
+old battery pack,electronic,power_bank
+electric toothbrush,electronic,electric_toothbrush
+broken electric shaver,electronic,electric_toothbrush
+old electric razor,electronic,electric_toothbrush
+desk fan,electronic,fan
+broken electric fan,electronic,fan
+old table fan with motor,electronic,fan
+plastic pencil case,plastic,storage_container
+reusable plastic lunch box,plastic,storage_container
+tupperware style plastic tub,plastic,storage_container
+plastic garden hose piece,plastic,hose_pipe
+old PVC pipe offcut,plastic,hose_pipe
+length of plastic tubing,plastic,hose_pipe
+plastic sunglasses frame,plastic,small_plastic_item
+plastic comb,plastic,small_plastic_item
+plastic pen casing,plastic,small_plastic_item
+plastic mesh bag from onions,plastic,produce_net
+plastic net bag from fruit,plastic,produce_net
+nylon mesh produce sack,plastic,produce_net
+plastic CD case,plastic,cd_case
+jewel case for a DVD,plastic,cd_case
+plastic video cassette box,plastic,cd_case
+plastic rain poncho,plastic,raincoat
+vinyl shower curtain,plastic,raincoat
+plastic tablecloth,plastic,raincoat
+plastic ice cream tub,plastic,ice_cream_tub
+plastic margarine tub,plastic,ice_cream_tub
+butter spread container plastic,plastic,ice_cream_tub
+plastic chair broken leg,plastic,plastic_furniture
+plastic garden chair,plastic,plastic_furniture
+plastic stool,plastic,plastic_furniture
+paper towel,paper,paper_towel
+kitchen roll sheets,paper,paper_towel
+paper hand towels,paper,paper_towel
+cardboard packaging sleeve,paper,card_sleeve
+card sleeve from a ready meal,paper,card_sleeve
+thin card packaging around a toothpaste tube,paper,card_sleeve
+paper tickets and stubs,paper,tickets
+train ticket made of card,paper,tickets
+cinema ticket stubs,paper,tickets
+paper packing material,paper,packing_paper
+crumpled brown packing paper,paper,packing_paper
+paper fill from an online order,paper,packing_paper
+coloured craft paper,paper,craft_paper
+children's drawings on paper,paper,craft_paper
+origami paper scraps,paper,craft_paper
+manila folder,paper,folder
+cardboard file folder,paper,folder
+paper document wallet,paper,folder
+paper sack for flour,paper,paper_sack
+empty sugar paper bag,paper,paper_sack
+cement paper sack,paper,paper_sack
+comic books,paper,comic
+old comics and annuals,paper,comic
+paper puzzle book,paper,comic
+avocado skin and stone,organic,avocado
+avocado peel,organic,avocado
+leftover guacamole and avocado pit,organic,avocado
+rice husks,organic,husks
+wheat straw and chaff,organic,husks
+dry hay,organic,husks
+cooked lentils gone off,organic,cooked_food
+leftover soup,organic,cooked_food
+old stew from the fridge,organic,cooked_food
+houseplant that died,organic,houseplant
+dead potted plant without the pot,organic,houseplant
+dried herb stems,organic,houseplant
+cheese rind,organic,dairy_scraps
+spoiled yoghurt,organic,dairy_scraps
+sour milk,organic,dairy_scraps
+seaweed from the beach,organic,seaweed
+pine needles,organic,seaweed
+pine cones from the yard,organic,seaweed
+cake crumbs,organic,baked_goods
+stale biscuits,organic,baked_goods
+leftover birthday cake,organic,baked_goods
+glass marbles,glass,glass_decor
+glass ornament bauble,glass,glass_decor
+glass paperweight,glass,glass_decor
+glass beer mug,glass,beer_mug
+heavy glass pint tankard,glass,beer_mug
+glass stein,glass,beer_mug
+glass test tube,glass,lab_glass
+laboratory glass beaker,glass,lab_glass
+glass measuring cylinder,glass,lab_glass
+glass shower screen,glass,glass_panel
+glass table top,glass,glass_panel
+glass cabinet shelf,glass,glass_panel
+glass ketchup bottle,glass,condiment_glass
+empty glass mustard jar,glass,condiment_glass
+glass bottle of hot sauce,glass,condiment_glass
+glass kombucha bottle,glass,swing_top
+swing top glass bottle,glass,swing_top
+glass water carafe,glass,swing_top
+headphones with bluetooth,electronic,bluetooth_device
+bluetooth speaker,electronic,bluetooth_device
+wireless earbuds charging case,electronic,bluetooth_device
+electric drill,electronic,power_tool
+cordless screwdriver,electronic,power_tool
+broken power tool,electronic,power_tool
+vacuum cleaner,electronic,vacuum
+cordless stick vacuum,electronic,vacuum
+robot vacuum cleaner,electronic,vacuum
+LED desk lamp,electronic,lamp
+electric table lamp,electronic,lamp
+string fairy lights,electronic,lamp
+electric blender,electronic,blender
+food processor appliance,electronic,blender
+coffee machine,electronic,blender
+calculator,electronic,calculator
+pocket electronic calculator,electronic,calculator
+digital alarm clock,electronic,calculator
+set top box,electronic,set_top_box
+DVD player,electronic,set_top_box
+old satellite receiver,electronic,set_top_box

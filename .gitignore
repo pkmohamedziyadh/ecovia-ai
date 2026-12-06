@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated at runtime (recreated automatically)
+data/*.db
+data/*.db-journal
+ml/model/*.joblib
+
+# Local secrets / editor / OS
+.streamlit/secrets.toml
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

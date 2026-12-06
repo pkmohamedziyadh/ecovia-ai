@@ -1,0 +1,201 @@
+{
+  "trained_at": "2026-12-06T12:32:40+00:00",
+  "sklearn_version": "1.9.1",
+  "model": "TF-IDF (word 1-2 grams + char_wb 3-5 grams) + Logistic Regression",
+  "best_C": 3.0,
+  "include_feedback": false,
+  "dataset": {
+    "total_samples": 465,
+    "item_groups": 156,
+    "per_category": {
+      "electronic": 95,
+      "glass": 84,
+      "organic": 93,
+      "paper": 95,
+      "plastic": 98
+    },
+    "train_samples": 348,
+    "test_samples": 117,
+    "train_groups": 117,
+    "test_groups": 39,
+    "group_overlap": 0
+  },
+  "test": {
+    "accuracy": 0.8889,
+    "precision_macro": 0.9003,
+    "recall_macro": 0.8917,
+    "f1_macro": 0.8902,
+    "per_class": {
+      "plastic": {
+        "precision": 0.96,
+        "recall": 1.0,
+        "f1-score": 0.9795918367346939,
+        "support": 24.0
+      },
+      "paper": {
+        "precision": 0.7419354838709677,
+        "recall": 0.9583333333333334,
+        "f1-score": 0.8363636363636363,
+        "support": 24.0
+      },
+      "organic": {
+        "precision": 0.9047619047619048,
+        "recall": 0.7916666666666666,
+        "f1-score": 0.8444444444444444,
+        "support": 24.0
+      },
+      "electronic": {
+        "precision": 0.8947368421052632,
+        "recall": 0.7083333333333334,
+        "f1-score": 0.7906976744186046,
+        "support": 24.0
+      },
+      "glass": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 21.0
+      },
+      "accuracy": 0.8888888888888888,
+      "macro avg": {
+        "precision": 0.9002868461476272,
+        "recall": 0.8916666666666668,
+        "f1-score": 0.8902195183922759,
+        "support": 117.0
+      },
+      "weighted avg": {
+        "precision": 0.8977300986129508,
+        "recall": 0.8888888888888888,
+        "f1-score": 0.887404634248488,
+        "support": 117.0
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "plastic",
+        "paper",
+        "organic",
+        "electronic",
+        "glass"
+      ],
+      "matrix": [
+        [
+          24,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          23,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          19,
+          2,
+          0
+        ],
+        [
+          1,
+          5,
+          1,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          21
+        ]
+      ]
+    },
+    "misclassified": [
+      {
+        "text": "coffee grounds",
+        "true": "organic",
+        "predicted": "paper"
+      },
+      {
+        "text": "spent espresso coffee grounds",
+        "true": "organic",
+        "predicted": "paper"
+      },
+      {
+        "text": "coffee filter with grounds",
+        "true": "organic",
+        "predicted": "paper"
+      },
+      {
+        "text": "small branches and twigs",
+        "true": "organic",
+        "predicted": "electronic"
+      },
+      {
+        "text": "tomatoes",
+        "true": "organic",
+        "predicted": "electronic"
+      },
+      {
+        "text": "keyboard",
+        "true": "electronic",
+        "predicted": "paper"
+      },
+      {
+        "text": "ipad",
+        "true": "electronic",
+        "predicted": "organic"
+      },
+      {
+        "text": "printer",
+        "true": "electronic",
+        "predicted": "paper"
+      },
+      {
+        "text": "inkjet printer",
+        "true": "electronic",
+        "predicted": "paper"
+      },
+      {
+        "text": "manila folder",
+        "true": "paper",
+        "predicted": "organic"
+      },
+      {
+        "text": "coffee machine",
+        "true": "electronic",
+        "predicted": "paper"
+      },
+      {
+        "text": "set top box",
+        "true": "electronic",
+        "predicted": "paper"
+      },
+      {
+        "text": "dvd player",
+        "true": "electronic",
+        "predicted": "plastic"
+      }
+    ]
+  },
+  "cross_validation": {
+    "folds": 5,
+    "accuracy_mean": 0.8517,
+    "accuracy_std": 0.0352,
+    "f1_macro_mean": 0.854,
+    "f1_macro_std": 0.0367,
+    "fold_accuracy": [
+      0.871,
+      0.9032,
+      0.8191,
+      0.8065,
+      0.8587
+    ]
+  }
+}

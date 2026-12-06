@@ -1,0 +1,32 @@
+{
+  "_meta": {
+    "description": "Materials ECOVIA AI recognises but does not yet classify. When one of these is mentioned and no supported material is named, the agent says so honestly instead of forcing the item into one of the five categories."
+  },
+  "materials": {
+    "metal": {
+      "label": "Metal",
+      "keywords": ["metal", "aluminium", "aluminum", "tin can", "tin cans", "steel", "iron", "copper", "brass", "foil tray", "drink can", "soda can", "beer can", "food can", "aerosol can", "scrap metal", "nail", "nails", "screws"],
+      "advice": "Clean metal food and drink cans are widely recyclable in mixed recycling. Scrap metal goes to a household recycling centre or scrap dealer. Empty aerosols are often accepted with cans, but check locally."
+    },
+    "textile": {
+      "label": "Textiles",
+      "keywords": ["clothes", "clothing", "shirt", "t-shirt", "jeans", "fabric", "textile", "textiles", "socks", "shoes", "trainers", "curtain", "bedsheet", "towel", "jacket", "dress"],
+      "advice": "Wearable clothes and shoes can be donated. Worn-out textiles can go to textile banks or recycling centres. Keep them dry."
+    },
+    "ceramic": {
+      "label": "Ceramics",
+      "keywords": ["ceramic", "porcelain", "pottery", "mug", "crockery", "china plate", "tile", "tiles", "terracotta"],
+      "advice": "Ceramics are not accepted with glass recycling. Wrap broken pieces and place them in general waste, or take larger amounts to a recycling centre as rubble."
+    },
+    "rubber": {
+      "label": "Rubber",
+      "keywords": ["rubber", "tyre", "tire", "tyres", "tires", "inner tube", "rubber band", "balloon"],
+      "advice": "Tyres must go to a tyre retailer or recycling centre. Small rubber items generally go in general waste."
+    },
+    "wood_furniture": {
+      "label": "Treated wood and furniture",
+      "keywords": ["furniture", "sofa", "mattress", "wardrobe", "painted wood", "treated wood", "plywood", "chipboard", "mdf"],
+      "advice": "Bulky items usually need a bulky-waste collection or a recycling-centre visit. Usable furniture can be donated. Treated or painted wood must not be composted or burned."
+    }
+  }
+}

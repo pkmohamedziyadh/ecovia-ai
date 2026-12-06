@@ -1,0 +1,28 @@
+[server]
+headless = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#238B57"
+backgroundColor = "#F8FAF7"
+secondaryBackgroundColor = "#EAF3E8"
+textColor = "#1B2A22"
+linkColor = "#238B57"
+borderColor = "#DCE6D9"
+showWidgetBorder = true
+baseRadius = "12px"
+buttonRadius = "10px"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, system-ui, sans-serif"
+headingFontWeights = [700, 650, 600]
+chartCategoricalColors = ["#2F80C9", "#D08A2E", "#238B57", "#8A63D2", "#1AA0A8"]
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F6EF"
